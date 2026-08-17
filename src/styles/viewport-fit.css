@@ -1,0 +1,336 @@
+:root {
+  --store-header-height: 72px;
+  --store-initial-chrome-height: 124px;
+  --store-viewport-height: calc(100dvh - var(--store-header-height));
+  --store-section-padding-y: clamp(42px, 6dvh, 68px);
+}
+
+.home-page > section,
+.home-page > .reveal,
+.home-page section[id] {
+  scroll-margin-top: calc(var(--store-header-height) + 14px);
+}
+
+@media (min-width: 1024px) {
+  .home-page .hero {
+    height: calc(100dvh - var(--store-initial-chrome-height));
+    min-height: 596px;
+  }
+
+  .home-page .hero-image {
+    min-height: 0;
+    height: 100%;
+  }
+
+  .home-page .hero-copy {
+    padding-top: clamp(45px, 7dvh, 75px);
+    padding-bottom: clamp(45px, 7dvh, 75px);
+  }
+
+  .home-page #pillows,
+  .home-page .split,
+  .home-page .range,
+  .home-page .benefits,
+  .home-page .testimonials,
+  .home-page .help {
+    min-height: var(--store-viewport-height);
+  }
+
+  .home-page #pillows,
+  .home-page .range,
+  .home-page .testimonials,
+  .home-page .help {
+    padding-top: var(--store-section-padding-y);
+    padding-bottom: var(--store-section-padding-y);
+  }
+
+  .home-page #pillows,
+  .home-page .help,
+  .home-page .testimonials > .wrap,
+  .home-page .range > .wrap {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .home-page .testimonials > .wrap,
+  .home-page .range > .wrap {
+    min-height: calc(
+      var(--store-viewport-height) - (var(--store-section-padding-y) * 2)
+    );
+  }
+
+  .home-page .section-head {
+    margin-bottom: clamp(24px, 4dvh, 42px);
+  }
+
+  .home-page .product-image,
+  .home-page .product-card > a > img {
+    height: clamp(190px, 26dvh, 250px);
+  }
+
+  .home-page .card-content {
+    padding: clamp(16px, 2.2dvh, 21px);
+  }
+
+  .home-page .product-card ul {
+    margin-top: 9px;
+    margin-bottom: 14px;
+  }
+
+  .home-page .product-card li {
+    margin: 4px 0;
+  }
+
+  .home-page .price-row {
+    margin: 11px 0;
+  }
+
+  .home-page .split {
+    height: var(--store-viewport-height);
+    min-height: 0;
+    max-height: none;
+    align-items: stretch;
+  }
+
+  .home-page .split > .reveal {
+    min-width: 0;
+    min-height: 0;
+  }
+
+  .home-page .split > .reveal:first-child {
+    height: 100%;
+    overflow: hidden;
+  }
+
+  .home-page .split > .reveal:first-child img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 45%;
+  }
+
+  .home-page .split > div:last-child {
+    padding: clamp(42px, 6dvh, 68px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 0;
+  }
+
+  .home-page .range {
+    margin-top: var(--store-section-padding-y);
+  }
+
+  .home-page .range-grid > .reveal {
+    height: clamp(300px, 48dvh, 410px);
+  }
+
+  .home-page .benefits {
+    padding-top: var(--store-section-padding-y);
+    padding-bottom: var(--store-section-padding-y);
+  }
+
+  .home-page .benefit-image img {
+    height: min(64dvh, 590px);
+  }
+
+  .home-page .benefit-list {
+    margin-top: clamp(22px, 4dvh, 38px);
+  }
+
+  .home-page .benefit-list > .reveal {
+    padding-top: clamp(15px, 2.5dvh, 23px);
+    padding-bottom: clamp(15px, 2.5dvh, 23px);
+  }
+
+  .home-page .testimonial-grid blockquote {
+    padding: clamp(24px, 3.5dvh, 32px);
+  }
+
+  .home-page .testimonial-grid blockquote p {
+    font-size: clamp(21px, 2.5dvh, 25px);
+  }
+
+  .home-page .help button {
+    padding-top: clamp(22px, 3dvh, 30px);
+    padding-bottom: clamp(22px, 3dvh, 30px);
+  }
+}
+
+@media (min-width: 1024px) and (max-height: 800px) {
+  :root {
+    --store-section-padding-y: 34px;
+  }
+
+  .home-page .hero {
+    min-height: 560px;
+  }
+
+  .home-page .hero-copy {
+    padding-top: 38px;
+    padding-bottom: 38px;
+  }
+
+  .home-page .hero h1 {
+    font-size: clamp(48px, 4.5vw, 66px);
+    margin-bottom: 18px;
+  }
+
+  .home-page .hero-product {
+    margin-top: 20px;
+  }
+
+  .home-page .hero small {
+    margin-top: 22px;
+  }
+
+  .home-page .section-head {
+    margin-bottom: 20px;
+  }
+
+  .home-page .section-head h2,
+  .home-page .split h2,
+  .home-page .benefits h2 {
+    font-size: clamp(38px, 3.5vw, 44px);
+  }
+
+  .home-page .product-grid,
+  .home-page .range-grid {
+    gap: 15px;
+  }
+
+  .home-page .product-image,
+  .home-page .product-card > a > img {
+    height: clamp(165px, 24dvh, 195px);
+  }
+
+  .home-page .card-content {
+    padding: 14px;
+  }
+
+  .home-page .product-card h3 {
+    font-size: 24px;
+    margin: 5px 0;
+  }
+
+  .home-page .product-card ul {
+    margin: 6px 0 9px;
+    font-size: 13px;
+  }
+
+  .home-page .product-card li {
+    margin: 2px 0;
+  }
+
+  .home-page .price-row {
+    margin: 7px 0;
+  }
+
+  .home-page .product-card .button {
+    min-height: 44px;
+  }
+
+  .home-page .split {
+    height: min(var(--store-viewport-height), 620px);
+    min-height: min(var(--store-viewport-height), 620px);
+    max-height: 620px;
+  }
+
+  .home-page .split > div:last-child {
+    padding: 38px;
+  }
+
+  .home-page .range-grid > .reveal {
+    height: clamp(270px, 43dvh, 330px);
+  }
+
+  .home-page .benefit-image img {
+    height: min(64dvh, 500px);
+  }
+
+  .home-page .benefit-list {
+    margin-top: 18px;
+  }
+
+  .home-page .benefit-list > .reveal {
+    padding: 13px 10px;
+  }
+
+  .home-page .testimonial-grid blockquote {
+    padding: 22px;
+  }
+
+  .home-page .testimonial-grid blockquote p {
+    font-size: 21px;
+  }
+}
+
+@media (min-width: 1024px) and (max-height: 720px) {
+  :root {
+    --store-section-padding-y: 28px;
+  }
+
+  .home-page #pillows,
+  .home-page .range,
+  .home-page .benefits,
+  .home-page .testimonials,
+  .home-page .help {
+    min-height: auto;
+  }
+
+  .home-page .product-image,
+  .home-page .product-card > a > img {
+    height: 165px;
+  }
+
+  .home-page .range-grid > .reveal {
+    height: 275px;
+  }
+}
+
+@media (max-width: 1023px) {
+  :root {
+    --store-header-height: 72px;
+  }
+
+  .home-page > section,
+  .home-page > .reveal,
+  .home-page section[id] {
+    min-height: auto;
+    scroll-margin-top: calc(var(--store-header-height) + 12px);
+  }
+
+  .home-page .split {
+    grid-template-columns: 1fr;
+    height: auto;
+    min-height: auto;
+    max-height: none;
+    align-items: normal;
+  }
+
+  .home-page .split > .reveal:first-child {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+  }
+
+  .home-page .split > .reveal:first-child img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 45%;
+  }
+
+  .home-page .split > div:last-child {
+    padding: 45px;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .home-page .split > div:last-child {
+    padding: 42px 25px;
+  }
+}
